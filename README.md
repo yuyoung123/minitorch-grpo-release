@@ -150,31 +150,3 @@ python -m scripts.qwen3_benchmark --checkpoint "$CKPT" \
 
 The answer audit automatically categorizes numeric correctness and output
 format. The archived manually reviewed comparison also resolves flagged items.
-
-## Archived results
-
-- [Poster data and measurement scopes](results/poster/README.md) contain the
-  six CSVs for quality, throughput, decoding, and ablations. The generation
-  benchmark above is a separate check. The original poster performance runs
-  used their recorded experiment-specific configurations.
-- [Tiny two-update result](results/tiny/result.json) records two nonzero
-  parameter updates compared against actual TRL loss and the reference
-  gradients, parameters, and optimizer state.
-- [Qwen3-0.6B replay](results/replay/comparison/step-table.md) shows both
-  schedules. Warmup25 passed 20/20 strict and functional checks. The
-  constant-LR case kept a strict coordinate failure. The
-  [archived replay criteria](results/replay/warmup25/criteria.json)
-  specify the protocol and numerical thresholds.
-- [Native seed 42](results/quality/native-seed42/summary.json) and
-  [matched TRL seed 42](results/quality/trl-seed42/summary.json) each went
-  from 107/256 to 145/256 strict correct on the held-out split after
-  free-sampling training. Their paired predictions and
-  [format/numeric review](results/quality/trl-seed42/comparison.json) are
-  included.
-
-These results were archived with their original experiment settings. The
-release source is for fresh runs. The source hashes and paths embedded in
-archived results identify the source used for those experiments. Resume an
-older native run with the original source recorded in its contract. Model
-weights, adapter checkpoints, prepared data, and full GPU traces are kept
-outside the package.
