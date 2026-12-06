@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "steps": [
+    {
+      "adapter_max_abs_step_change": 0.0004999999073334038,
+      "step": 1,
+      "native_loss": 0.0,
+      "trl_loss": 1.4901161193847656e-08,
+      "native_raw_grad_norm": 0.15836909158658594,
+      "trl_raw_grad_norm": 0.15836910903453827,
+      "raw_gradient_max_abs_error": 1.862645149230957e-08,
+      "parameter_max_abs_error": 1.7462298274040222e-10,
+      "moment_max_abs_error": {
+        "exp_avg": 1.862645149230957e-09,
+        "exp_avg_sq": 1.4779288903810084e-12
+      }
+    },
+    {
+      "adapter_max_abs_step_change": 0.000500673777423799,
+      "step": 2,
+      "native_loss": -0.0007745474576950073,
+      "trl_loss": -0.0007745623588562012,
+      "native_raw_grad_norm": 0.15871707778890554,
+      "trl_raw_grad_norm": 0.158717080950737,
+      "raw_gradient_max_abs_error": 2.0954757928848267e-08,
+      "parameter_max_abs_error": 4.94765117764473e-09,
+      "moment_max_abs_error": {
+        "exp_avg": 3.259629011154175e-09,
+        "exp_avg_sq": 2.7284841053187847e-12
+      }
+    }
+  ],
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "trl": "0.26.0",
+    "peft": "0.18.0",
+    "transformers": "4.57.3"
+  },
+  "source_sha256": {
+    "tests/test_native_grpo.py": "4936beb89873fb1d66624fb7ceb2d7c897175710b7ce5d6d1f70b10bd1e028e5",
+    "tests/test_objective.py": "48641f8cdc971fb1ee988da302842f32767b7c32319f54469bc3d25d0088ea8f",
+    "minitorch/grpo_training.py": "5ff0aa0e206ce9a8bd7a62774619138a54d18229b9b54b6afc9d0b5ea4c75b1a",
+    "minitorch/lora.py": "835f077cbae0fbe1352c3c83c81ec1c24074c7762f4a8ef531da2f6b5f608804",
+    "scripts/grpo_tiny_milestone.py": "3e11b5838d55255818eb02cf5c01177b6b2ba755e8cb9694bf7b1e6227dec52f"
+  }
+}

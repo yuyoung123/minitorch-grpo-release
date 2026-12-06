@@ -1,0 +1,7 @@
+run_type,framework,seed,applied_updates,examples,before_correct,after_correct,before_accuracy_pct,after_accuracy_pct,gain_pp
+historical,MiniTorch,42,100,256,107,145,41.796875,56.640625,14.84375
+historical,TRL,42,100,256,107,145,41.796875,56.640625,14.84375
+historical,MiniTorch,71,100,256,107,145,41.796875,56.640625,14.84375
+historical,TRL,71,100,256,107,150,41.796875,58.59375,16.796875
+historical,MiniTorch,73,100,256,107,153,41.796875,59.765625,17.96875
+L40S replication,TRL,73,100,256,107,140,41.796875,54.6875,12.890625

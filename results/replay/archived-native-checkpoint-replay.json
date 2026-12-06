@@ -1,0 +1,20 @@
+[
+  {
+    "step": 10,
+    "checkpoint": "runs\\native-grpo-gsm8k-20261109-recompute\\checkpoint-00005.npz",
+    "sha256": "d732b9c39bd9526e0a5c90e53b2dd8e2921a28622a795404e85ea89153fbb8fd",
+    "arrays": 1176,
+    "all_arrays_exact": true,
+    "max_abs_error": 0.0,
+    "nonexact": []
+  },
+  {
+    "step": 20,
+    "checkpoint": "runs\\native-grpo-gsm8k-20261109-recompute\\checkpoint-00010.npz",
+    "sha256": "a6ca7db7eed1b3fb505d39b17362766c32b40af24e185130bc27a9e125afaa1a",
+    "arrays": 1176,
+    "all_arrays_exact": true,
+    "max_abs_error": 0.0,
+    "nonexact": []
+  }
+]

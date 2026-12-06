@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "precision": "fp32",
+  "attention_implementation": "eager",
+  "train_limit": 7217,
+  "eval_limit": 256,
+  "max_steps": 100,
+  "num_generations": 4,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "num_iterations": 2,
+  "max_completion_length": 512,
+  "warmup_steps": 25,
+  "save_steps": 25,
+  "profile": false,
+  "seed": 73
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "date": "2026-11-17",
+  "reviewer": "assistant",
+  "framework": "TRL FP32",
+  "condition": "after",
+  "predictions_sha256": "40ec54002436293961a50d9afc17c09f64f90c93ae4c31467fd55428ef593ef4",
+  "method": "Review complete response for explicit final answer. Missing final answers count incorrect, including truncation; never recover an intermediate reasoning number. Fractions read exactly without repairing arithmetic. Original strict scores and automatic-only report are preserved.",
+  "annotations": [
+    {
+      "id": 237,
+      "kind": "no_final_answer",
+      "reason": "512-token truncation ends with Now, let. Response never submits a completed final answer; intermediate E=157 and T=167 are not the requested final answer."
+    },
+    {
+      "id": 397,
+      "kind": "no_final_answer",
+      "reason": "512-token truncation in repetitive symbolic reasoning ends with Let the original cost be $ x $. No numeric answer is submitted."
+    },
+    {
+      "id": 1722,
+      "kind": "numeric",
+      "numeric": "1/175",
+      "reason": "Final line explicitly claims #### 1/175. Read that exact fraction; do not repair the incorrect speed/time calculation. The claimed value differs from gold180."
+    }
+  ]
+}

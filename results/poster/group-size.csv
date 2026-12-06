@@ -1,0 +1,7 @@
+framework,prompts_per_rollout,generations_per_prompt,rollouts_total,optimizer_calls_total,measured_cycles,measured_generated_tokens,generation_tokens_per_second,median_cycle_seconds,total_measured_cycle_seconds
+MiniTorch,2,2,8,16,7,3363,3.844,126.796,1052.22
+TRL,2,2,8,16,7,3293,47.414,10.879,87.71
+MiniTorch,2,4,8,16,7,6928,7.503,178.452,1256.48
+TRL,2,4,8,16,7,6839,90.078,15.777,112.19
+MiniTorch,2,8,8,16,7,13745,13.404,232.273,1676.43
+TRL,2,8,8,16,7,13012,181.964,20.801,144.27

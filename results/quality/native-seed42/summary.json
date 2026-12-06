@@ -1,0 +1,30 @@
+{
+  "before": {
+    "n": 256,
+    "correct": 107,
+    "accuracy": 0.41796875,
+    "mean_reward": 0.41796875,
+    "validity": 0.97265625,
+    "truncation_rate": 0.0,
+    "mean_completion_tokens": 96.75390625
+  },
+  "after": {
+    "n": 256,
+    "correct": 145,
+    "accuracy": 0.56640625,
+    "mean_reward": 0.56640625,
+    "validity": 0.9921875,
+    "truncation_rate": 0.0,
+    "mean_completion_tokens": 115.90625
+  },
+  "accuracy_delta": 0.1484375,
+  "wrong_to_correct": 52,
+  "correct_to_wrong": 14,
+  "paired_bootstrap_95": [
+    0.08984375,
+    0.2109375
+  ],
+  "scope": "single-seed fixed256 held-out validation comparison; no test-set claim",
+  "optimizer_steps": 100,
+  "training_rollouts": 50
+}

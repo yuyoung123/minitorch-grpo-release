@@ -1,0 +1,11 @@
+{
+  "train_limit": 64,
+  "eval_limit": 16,
+  "max_steps": 10,
+  "num_generations": 4,
+  "micro_batch_size": 2,
+  "gradient_accumulation_steps": 2,
+  "num_iterations": 2,
+  "max_completion_length": 256,
+  "profile": true
+}

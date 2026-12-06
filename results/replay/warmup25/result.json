@@ -1,0 +1,41 @@
+{
+  "completed_steps": 20,
+  "strict_passed": true,
+  "functional_passed": true,
+  "strict_failed_steps": [],
+  "functional_failed_steps": [],
+  "source_unchanged": true,
+  "initial_adapter": {
+    "path": "runs\\native-grpo-gsm8k-20261109-recompute\\checkpoint-00000.npz",
+    "sha256": "354c3b7ef4b8dba689fb980aaf7424edeb888bb8bb6467dfe45ad6618070582f",
+    "step": 0,
+    "tensors": 392,
+    "exact_roundtrip_verified": true
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "trl": "0.26.0",
+      "transformers": "4.57.3",
+      "peft": "0.18.0",
+      "datasets": "4.4.1",
+      "accelerate": "1.12.0"
+    },
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "mps_available": false,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_memory_bytes": 12792037376,
+    "cuda_architectures": [
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  }
+}

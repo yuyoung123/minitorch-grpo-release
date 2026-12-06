@@ -1,0 +1,10 @@
+# Preserve archived CSV bytes and their hashes; Python csv uses CRLF records.
+*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Immutable experiment bytes are referenced by SHA256 manifests, including raw logs.
+validation/native-grpo*/** -text -whitespace
+
+# Keep archived fixture and result hashes stable across platforms.
+results/replay/** -text -whitespace
+results/quality/** -text -whitespace
+results/tiny/** -text -whitespace

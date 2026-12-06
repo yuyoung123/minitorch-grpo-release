@@ -1,0 +1,7 @@
+intervention,timing_scope,rollouts_per_arm,optimizer_calls_per_arm,timed_cycles,generated_tokens_per_arm_in_timed_cycles,baseline_seconds,candidate_seconds,latency_reduction_pct
+LoRA input reuse,generation,16,32,15,16042,2095.943534,1968.877719,6.0625
+LoRA input reuse,cycle,16,32,15,16042,2808.655799,2681.752949,4.5183
+RMSNorm fusion,generation,16,32,15,16042,2024.560974,1645.316032,18.7322
+RMSNorm fusion,cycle,16,32,15,16042,2756.404222,2326.103624,15.6109
+Softmax fusion on RoPE,generation,16,32,15,16042,1567.651981,1543.300462,1.5534
+Softmax fusion on RoPE,cycle,16,32,15,16042,2248.781167,2239.691690,0.4042

@@ -1,0 +1,41 @@
+{
+  "completed_steps": 100,
+  "train_metrics": {
+    "train_runtime": 660.1212,
+    "train_samples_per_second": 1.212,
+    "train_steps_per_second": 0.151,
+    "total_flos": 0.0,
+    "train_loss": -7.002074208230625e-05
+  },
+  "baseline": {
+    "label": "baseline",
+    "split": "validation_from_train",
+    "n": 256,
+    "accuracy": 0.41796875,
+    "mean_reward": 0.41796875,
+    "validity": 0.97265625,
+    "truncation_rate": 0.0,
+    "mean_completion_tokens": 96.75390625,
+    "decoding": "greedy",
+    "max_completion_length": 512
+  },
+  "trained": {
+    "label": "trained",
+    "split": "validation_from_train",
+    "n": 256,
+    "accuracy": 0.56640625,
+    "mean_reward": 0.56640625,
+    "validity": 0.98046875,
+    "truncation_rate": 0.0078125,
+    "mean_completion_tokens": 125.6796875,
+    "decoding": "greedy",
+    "max_completion_length": 512
+  },
+  "adapter_max_abs_change": 0.0003372039645910263,
+  "nonconstant_reward_groups": 48,
+  "pipeline_completed": true,
+  "adapter_roundtrip_verified": true,
+  "adapter_parameters_changed": true,
+  "learning_signal_observed": true,
+  "note": "Smoke completion is not evidence of downstream improvement."
+}

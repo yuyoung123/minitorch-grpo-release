@@ -1,0 +1,54 @@
+{
+  "loss_absolute_tolerance": 1e-05,
+  "raw_and_clipped_gradients": {
+    "atol": 3e-06,
+    "rtol": 0.0003
+  },
+  "raw_gradient_norm_absolute_tolerance": 0.0001,
+  "parameters": {
+    "atol": 3e-06,
+    "rtol": 3e-05
+  },
+  "adamw_moments": {
+    "atol": 3e-07,
+    "rtol": 0.0003
+  },
+  "checks": "All tensor entries checked after each of two nonzero-lr updates.",
+  "fixed_rollout": {
+    "ids": [
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        9,
+        3,
+        4,
+        5
+      ],
+      [
+        9,
+        3,
+        8,
+        7
+      ]
+    ],
+    "prompt_length": 2,
+    "rewards": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "group_size": 2
+  },
+  "scope": "Two-layer Qwen3 (hidden16, vocab37), q/v LoRA rank2 alpha4; MiniTorch GPU recomputation vs HF/PEFT CPU, actual TRL compute_loss; identical base and initial A/B weights, AdamW lr0.0005, clip1, beta0.04."
+}

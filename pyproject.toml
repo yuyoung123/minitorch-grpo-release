@@ -1,0 +1,18 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+extend-exclude = ["output"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "W6", "B", "I", "UP"]
+# B905 (zip strict) would change runtime behavior; B008 is the course Scalar API.
+ignore = ["B008", "B905", "UP031"]
+
+[tool.ruff.lint.per-file-ignores]
+"minitorch/__init__.py" = ["F401", "F403"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["minitorch", "evaluation", "trl_reference", "scripts", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

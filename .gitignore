@@ -1,0 +1,41 @@
+.DS_Store
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+data/
+runs/
+work/
+.cache/
+.conda-env/
+.conda-env-*/
+tmp/
+output/
+grpo-*.out
+grpo-*.err
+qwen3-*.out
+qwen3-*.err
+
+# Ignore regenerated HW3 build, test and training outputs.
+*.egg-info/
+*.so
+.pytest_cache/
+.hypothesis/
+mt_*.out
+mt_*.err
+workdir_*/
+
+# Local experiment arrays, model/adapter copies and host diagnostics.
+experiments/**/results/
+experiments/**/adapter/
+experiments/**/*.npz
+experiments/**/*.npy
+experiments/**/*.safetensors
+experiments/**/tokenizer.json
+experiments/**/matplotlib-cache/
+experiments/**/*runtime-contract.json
+experiments/20261031T071428Z-memory/
+
+# Native GRPO checkpoints remain local; commit compact logs, JSON and source snapshots.
+validation/native-grpo*/**/*.npz
+validation/native-grpo*/**/*.npy

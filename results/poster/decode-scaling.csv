@@ -1,0 +1,9 @@
+arm,live_rows,cache_length,processes_per_arm,p50_ms,p95_ms,fixed_step_aggregate_tokens_per_second,exploratory
+baseline,4,162,4,284.373,286.278,14.066,false
+baseline,8,162,4,285.548,287.447,28.016,false
+baseline,16,162,4,286.264,287.707,55.892,false
+baseline,32,162,1,284.180,286.073,112.605,true
+candidate,4,162,4,269.848,270.708,14.823,false
+candidate,8,162,4,268.868,271.379,29.754,false
+candidate,16,162,4,270.417,273.084,59.169,false
+candidate,32,162,1,274.564,284.176,116.549,true

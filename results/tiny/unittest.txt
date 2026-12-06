@@ -1,0 +1,6 @@
+test_two_updates_match_hf_peft_and_torch_adamw (tests.test_native_grpo.NativeModelTrajectoryParity.test_two_updates_match_hf_peft_and_torch_adamw) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.285s
+
+OK

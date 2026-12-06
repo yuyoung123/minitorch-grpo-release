@@ -1,0 +1,1717 @@
+{
+  "Warmup25": {
+    "completed_steps": 20,
+    "strict_passed": true,
+    "functional_passed": true,
+    "strict_failed_steps": [],
+    "functional_failed_steps": [],
+    "maxima": {
+      "raw": {
+        "max_abs_error": 4.783272743225098e-06,
+        "rms_error": 3.464757816654162e-08,
+        "relative_l2": 0.0002889215435217366,
+        "failed_elements": 0
+      },
+      "clipped": {
+        "max_abs_error": 8.67992639541626e-07,
+        "rms_error": 8.945261914276471e-09,
+        "relative_l2": 0.0002889215435217366,
+        "failed_elements": 0
+      },
+      "current": {
+        "max_abs_error": 7.009506225585938e-05,
+        "rms_error": 6.2025520791215594e-06,
+        "relative_l2": 7.1447323068187146e-06,
+        "failed_elements": 0
+      },
+      "parameter": {
+        "max_abs_error": 2.137053343176376e-07,
+        "rms_error": 5.952038893392228e-10,
+        "relative_l2": 5.84934407626202e-08,
+        "failed_elements": 0
+      },
+      "update": {
+        "max_abs_error": 2.137053343176376e-07,
+        "rms_error": 5.952038865021626e-10,
+        "relative_l2": 0.0009311091174050552,
+        "failed_elements": 0
+      },
+      "exp_avg": {
+        "max_abs_error": 1.6740523278713226e-07,
+        "rms_error": 1.4932113081508767e-09,
+        "relative_l2": 2.0016545994176577e-05,
+        "failed_elements": 0
+      },
+      "exp_avg_sq": {
+        "max_abs_error": 9.640643838793039e-11,
+        "rms_error": 8.275669262953167e-14,
+        "relative_l2": 1.347247417874782e-05,
+        "failed_elements": 0
+      },
+      "probe": {
+        "max_abs_error": 9.500980377197266e-05,
+        "rms_error": 8.814012651991062e-06,
+        "relative_l2": 1.1682022915364848e-05,
+        "failed_elements": 0
+      },
+      "loss": {
+        "max_abs_error": 4.2679453073068974e-07,
+        "rms_error": 4.2679453073068974e-07,
+        "relative_l2": 2.2351741790771483e+22,
+        "failed_elements": 0
+      },
+      "norm": {
+        "max_abs_error": 9.009954829908295e-05,
+        "rms_error": 9.009954829908295e-05,
+        "relative_l2": 0.00014089137461745335,
+        "failed_elements": 0
+      },
+      "old": {
+        "max_abs_error": 6.127357482910156e-05,
+        "rms_error": 6.2025520791215594e-06,
+        "relative_l2": 7.1447323068187146e-06,
+        "failed_elements": 0
+      },
+      "ref": {
+        "max_abs_error": 5.9723854064941406e-05,
+        "rms_error": 6.098529292955388e-06,
+        "relative_l2": 6.806106196868508e-06,
+        "failed_elements": 0
+      },
+      "advantage": {
+        "max_abs_error": 0.0,
+        "rms_error": 0.0,
+        "relative_l2": 0.0,
+        "failed_elements": 0
+      }
+    },
+    "final_comparisons": {
+      "raw": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 8.745118975639343e-07,
+        "rms_error": 1.147892520633428e-08,
+        "relative_l2": 2.0574061546646435e-05,
+        "cosine": 0.9999999998673348,
+        "worst": [
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 8.745118975639343e-07,
+            "coordinate": [
+              3,
+              252
+            ],
+            "native": -0.001638944260776043,
+            "trl": -0.0016398187726736069,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 7.757917046546936e-07,
+            "coordinate": [
+              4,
+              337
+            ],
+            "native": -0.0057431976310908794,
+            "trl": -0.005743973422795534,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.13.self_attn.q_proj.lora_B",
+            "max_abs_error": 7.301568984985352e-07,
+            "coordinate": [
+              11,
+              1470
+            ],
+            "native": 0.021825924515724182,
+            "trl": 0.02182665467262268,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.23.self_attn.q_proj.lora_B",
+            "max_abs_error": 7.040798664093018e-07,
+            "coordinate": [
+              4,
+              1790
+            ],
+            "native": -0.04267449304461479,
+            "trl": -0.0426751971244812,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.17.self_attn.q_proj.lora_B",
+            "max_abs_error": 7.003545761108398e-07,
+            "coordinate": [
+              5,
+              1917
+            ],
+            "native": 0.02814803645014763,
+            "trl": 0.02814873680472374,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "clipped": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.818430170416832e-07,
+        "rms_error": 5.127388611365675e-09,
+        "relative_l2": 1.6289087165069846e-05,
+        "cosine": 0.9999999998673375,
+        "worst": [
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 4.818430170416832e-07,
+            "coordinate": [
+              3,
+              252
+            ],
+            "native": -0.0009246724075637758,
+            "trl": -0.0009251542505808175,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 4.76837158203125e-07,
+            "coordinate": [
+              8,
+              238
+            ],
+            "native": -0.02907593734562397,
+            "trl": -0.029075460508465767,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 3.9744190871715546e-07,
+            "coordinate": [
+              4,
+              337
+            ],
+            "native": -0.0032402421347796917,
+            "trl": -0.003240639576688409,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.26.self_attn.q_proj.lora_B",
+            "max_abs_error": 3.511086106300354e-07,
+            "coordinate": [
+              9,
+              1595
+            ],
+            "native": 0.009664393030107021,
+            "trl": 0.009664041921496391,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.gate_proj.lora_B",
+            "max_abs_error": 3.2689422369003296e-07,
+            "coordinate": [
+              0,
+              396
+            ],
+            "native": -0.0125258294865489,
+            "trl": -0.01252550259232521,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "current": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 3.743171691894531e-05,
+        "rms_error": 4.935651334214131e-06,
+        "relative_l2": 4.72206884649742e-06,
+        "cosine": 0.999999999989264,
+        "worst": [
+          {
+            "tensor": "2",
+            "max_abs_error": 3.743171691894531e-05,
+            "coordinate": [
+              0,
+              213
+            ],
+            "native": -3.9803974628448486,
+            "trl": -3.9803600311279297,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "6",
+            "max_abs_error": 3.2901763916015625e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -1.6897902488708496,
+            "trl": -1.6898231506347656,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "7",
+            "max_abs_error": 3.2901763916015625e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -1.6897902488708496,
+            "trl": -1.6898231506347656,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "5",
+            "max_abs_error": 2.956390380859375e-05,
+            "coordinate": [
+              0,
+              85
+            ],
+            "native": -2.6373414993286133,
+            "trl": -2.6373119354248047,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 2.3126602172851562e-05,
+            "coordinate": [
+              0,
+              8
+            ],
+            "native": -2.2557737827301025,
+            "trl": -2.2557506561279297,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "parameter": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 2.1367441149777733e-07,
+        "rms_error": 5.952038893392228e-10,
+        "relative_l2": 5.84934407626202e-08,
+        "cosine": 0.9999999999999968,
+        "worst": [
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_B",
+            "max_abs_error": 2.1367441149777733e-07,
+            "coordinate": [
+              13,
+              330
+            ],
+            "native": -6.423105332942214e-06,
+            "trl": -6.636779744439991e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_A",
+            "max_abs_error": 1.5273690223693848e-07,
+            "coordinate": [
+              228,
+              13
+            ],
+            "native": -0.023438146337866783,
+            "trl": -0.023437993600964546,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.7.mlp.down_proj.lora_B",
+            "max_abs_error": 1.1863812687806785e-07,
+            "coordinate": [
+              11,
+              319
+            ],
+            "native": -1.8277203707839362e-05,
+            "trl": -1.839584183471743e-05,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_B",
+            "max_abs_error": 1.015364432532806e-07,
+            "coordinate": [
+              6,
+              537
+            ],
+            "native": 3.871529770549387e-06,
+            "trl": 3.973066213802667e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.18.self_attn.k_proj.lora_B",
+            "max_abs_error": 9.937502909451723e-08,
+            "coordinate": [
+              5,
+              230
+            ],
+            "native": -1.5181510207185056e-05,
+            "trl": -1.5082135178090539e-05,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "update": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 2.1367441149777733e-07,
+        "rms_error": 5.952038865021626e-10,
+        "relative_l2": 5.524324016442689e-05,
+        "cosine": 0.9999999985041215,
+        "worst": [
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_B",
+            "max_abs_error": 2.1367441149777733e-07,
+            "coordinate": [
+              13,
+              330
+            ],
+            "native": -6.423105332942214e-06,
+            "trl": -6.636779744439991e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_A",
+            "max_abs_error": 1.5273690223693848e-07,
+            "coordinate": [
+              228,
+              13
+            ],
+            "native": 1.576170325279236e-05,
+            "trl": 1.5914440155029297e-05,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.7.mlp.down_proj.lora_B",
+            "max_abs_error": 1.1863812687806785e-07,
+            "coordinate": [
+              11,
+              319
+            ],
+            "native": -1.8277203707839362e-05,
+            "trl": -1.839584183471743e-05,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_B",
+            "max_abs_error": 1.015364432532806e-07,
+            "coordinate": [
+              6,
+              537
+            ],
+            "native": 3.871529770549387e-06,
+            "trl": 3.973066213802667e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.18.self_attn.k_proj.lora_B",
+            "max_abs_error": 9.937502909451723e-08,
+            "coordinate": [
+              5,
+              230
+            ],
+            "native": -1.5181510207185056e-05,
+            "trl": -1.5082135178090539e-05,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "exp_avg": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 1.0663643479347229e-07,
+        "rms_error": 1.0411513475719311e-09,
+        "relative_l2": 1.420097373779192e-05,
+        "cosine": 0.9999999999057002,
+        "worst": [
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 1.0663643479347229e-07,
+            "coordinate": [
+              15,
+              252
+            ],
+            "native": -0.001367699820548296,
+            "trl": -0.0013678064569830894,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 8.754432201385498e-08,
+            "coordinate": [
+              4,
+              337
+            ],
+            "native": -0.0036552392411977053,
+            "trl": -0.003655326785519719,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 7.241033017635345e-08,
+            "coordinate": [
+              13,
+              238
+            ],
+            "native": -0.0030407072044909,
+            "trl": -0.0030406347941607237,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.16.self_attn.q_proj.lora_B",
+            "max_abs_error": 6.728805601596832e-08,
+            "coordinate": [
+              1,
+              1279
+            ],
+            "native": -0.0010439407778903842,
+            "trl": -0.0010440080659464002,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.3.self_attn.q_proj.lora_B",
+            "max_abs_error": 6.705522537231445e-08,
+            "coordinate": [
+              3,
+              571
+            ],
+            "native": 0.004506729543209076,
+            "trl": 0.004506796598434448,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "exp_avg_sq": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 6.59383658785373e-11,
+        "rms_error": 8.275669262953167e-14,
+        "relative_l2": 8.73984459693766e-06,
+        "cosine": 0.9999999999636572,
+        "worst": [
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 6.59383658785373e-11,
+            "coordinate": [
+              1,
+              252
+            ],
+            "native": 7.4824492912739515e-06,
+            "trl": 7.482383352908073e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.11.self_attn.q_proj.lora_B",
+            "max_abs_error": 5.047695594839752e-11,
+            "coordinate": [
+              2,
+              1597
+            ],
+            "native": 1.235342324434896e-06,
+            "trl": 1.2352918474789476e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 3.512923285597935e-11,
+            "coordinate": [
+              7,
+              358
+            ],
+            "native": 1.4179931895341724e-06,
+            "trl": 1.4179580603013164e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 2.6147972675971687e-11,
+            "coordinate": [
+              8,
+              238
+            ],
+            "native": 2.2727003852196503e-06,
+            "trl": 2.2726742372469744e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.6.self_attn.q_proj.lora_B",
+            "max_abs_error": 2.5693225325085223e-11,
+            "coordinate": [
+              8,
+              1661
+            ],
+            "native": 2.1507048586499877e-06,
+            "trl": 2.150730551875313e-06,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "probe": {
+        "elements": 185,
+        "tensors": 2,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.017353057861328e-05,
+        "rms_error": 7.383146460749042e-06,
+        "relative_l2": 9.78846810767964e-06,
+        "cosine": 0.9999999999522655,
+        "worst": [
+          {
+            "tensor": "4",
+            "max_abs_error": 4.017353057861328e-05,
+            "coordinate": [
+              0,
+              31
+            ],
+            "native": -1.4916552305221558,
+            "trl": -1.4916954040527344,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "0",
+            "max_abs_error": 3.719329833984375e-05,
+            "coordinate": [
+              0,
+              60
+            ],
+            "native": -2.019192695617676,
+            "trl": -2.019155502319336,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "loss": {
+        "elements": 1,
+        "tensors": 1,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 2.5407779804392794e-07,
+        "rms_error": 2.5407779804392794e-07,
+        "relative_l2": 0.00015605534721216337,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "loss",
+            "max_abs_error": 2.5407779804392794e-07,
+            "coordinate": [],
+            "native": -0.0016283802688121796,
+            "trl": -0.0016281261910141356,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "norm": {
+        "elements": 1,
+        "tensors": 1,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 2.2175264236423686e-05,
+        "rms_error": 2.2175264236423686e-05,
+        "relative_l2": 1.2510864236504242e-05,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "norm",
+            "max_abs_error": 2.2175264236423686e-05,
+            "coordinate": [],
+            "native": 1.7724584317685395,
+            "trl": 1.7724806070327759,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "old": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 2.956390380859375e-05,
+        "rms_error": 4.543709572258014e-06,
+        "relative_l2": 4.350203713093235e-06,
+        "cosine": 0.9999999999905538,
+        "worst": [
+          {
+            "tensor": "3",
+            "max_abs_error": 2.956390380859375e-05,
+            "coordinate": [
+              0,
+              33
+            ],
+            "native": -3.449845314025879,
+            "trl": -3.4498157501220703,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 2.6702880859375e-05,
+            "coordinate": [
+              0,
+              40
+            ],
+            "native": -16.648340225219727,
+            "trl": -16.648313522338867,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "0",
+            "max_abs_error": 2.6106834411621094e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -1.0152326822280884,
+            "trl": -1.0152587890625,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 2.3365020751953125e-05,
+            "coordinate": [
+              0,
+              61
+            ],
+            "native": -5.563182353973389,
+            "trl": -5.563205718994141,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 2.1457672119140625e-05,
+            "coordinate": [
+              0,
+              5
+            ],
+            "native": -3.9420533180236816,
+            "trl": -3.9420318603515625,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "ref": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 3.826618194580078e-05,
+        "rms_error": 4.629544516351137e-06,
+        "relative_l2": 4.4230908319752334e-06,
+        "cosine": 0.9999999999912003,
+        "worst": [
+          {
+            "tensor": "5",
+            "max_abs_error": 3.826618194580078e-05,
+            "coordinate": [
+              0,
+              44
+            ],
+            "native": -1.4300516843795776,
+            "trl": -1.4300899505615234,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 3.5762786865234375e-05,
+            "coordinate": [
+              0,
+              19
+            ],
+            "native": -5.451700687408447,
+            "trl": -5.4517364501953125,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 3.170967102050781e-05,
+            "coordinate": [
+              0,
+              8
+            ],
+            "native": -2.1141860485076904,
+            "trl": -2.114217758178711,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 2.47955322265625e-05,
+            "coordinate": [
+              0,
+              40
+            ],
+            "native": -16.599153518676758,
+            "trl": -16.599178314208984,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "0",
+            "max_abs_error": 1.6927719116210938e-05,
+            "coordinate": [
+              0,
+              25
+            ],
+            "native": -2.2488996982574463,
+            "trl": -2.2489166259765625,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "advantage": {
+        "elements": 8,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 0.0,
+        "rms_error": 0.0,
+        "relative_l2": 0.0,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "0",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": 1.4997000694274902,
+            "trl": 1.4997000694274902,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "3",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -1.4997000694274902,
+            "trl": -1.4997000694274902,
+            "failed_elements": 0
+          }
+        ]
+      }
+    },
+    "parameter_max_error_first_nonzero_step": 2,
+    "parameter_max_error_final_over_first_nonzero": 1.016468568754996,
+    "failed_check_kinds": [],
+    "criteria_sha256": "af24393074a98bd156d98f6b9fa53122af5eebd21fcd7ce6790d28f2a71dc2c0",
+    "result_sha256": "3f51451f49caf2d2a5f62e78569731b2a7626cfdc315cef36b9bc974d714f842"
+  },
+  "Constant LR": {
+    "completed_steps": 20,
+    "strict_passed": false,
+    "functional_passed": true,
+    "strict_failed_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "functional_failed_steps": [],
+    "maxima": {
+      "raw": {
+        "max_abs_error": 3.330409526824951e-06,
+        "rms_error": 3.5600371396103705e-08,
+        "relative_l2": 8.20841896544787e-05,
+        "failed_elements": 0
+      },
+      "clipped": {
+        "max_abs_error": 1.3276003301143646e-06,
+        "rms_error": 1.4179832067732304e-08,
+        "relative_l2": 8.20841896544787e-05,
+        "failed_elements": 0
+      },
+      "current": {
+        "max_abs_error": 7.176399230957031e-05,
+        "rms_error": 6.494799704770739e-06,
+        "relative_l2": 6.9951316248914426e-06,
+        "failed_elements": 0
+      },
+      "parameter": {
+        "max_abs_error": 5.256781150819734e-06,
+        "rms_error": 6.936641072251973e-09,
+        "relative_l2": 6.816629684163242e-07,
+        "failed_elements": 1
+      },
+      "update": {
+        "max_abs_error": 5.256781150819734e-06,
+        "rms_error": 6.936641080336034e-09,
+        "relative_l2": 0.0009311091568276952,
+        "failed_elements": 3
+      },
+      "exp_avg": {
+        "max_abs_error": 9.988434612751007e-08,
+        "rms_error": 1.31136296550857e-09,
+        "relative_l2": 2.4918792558340355e-05,
+        "failed_elements": 0
+      },
+      "exp_avg_sq": {
+        "max_abs_error": 5.820766091346741e-11,
+        "rms_error": 8.660918473552517e-14,
+        "relative_l2": 1.322923492052223e-05,
+        "failed_elements": 0
+      },
+      "probe": {
+        "max_abs_error": 6.508827209472656e-05,
+        "rms_error": 7.55044856707699e-06,
+        "relative_l2": 9.779093161366995e-06,
+        "failed_elements": 0
+      },
+      "loss": {
+        "max_abs_error": 4.086532027144929e-07,
+        "rms_error": 4.086532027144929e-07,
+        "relative_l2": 2.2351741790771483e+22,
+        "failed_elements": 0
+      },
+      "norm": {
+        "max_abs_error": 6.524695408227643e-05,
+        "rms_error": 6.524695408227643e-05,
+        "relative_l2": 3.386356863128975e-05,
+        "failed_elements": 0
+      },
+      "old": {
+        "max_abs_error": 7.176399230957031e-05,
+        "rms_error": 5.971907640250913e-06,
+        "relative_l2": 6.9951316248914426e-06,
+        "failed_elements": 0
+      },
+      "ref": {
+        "max_abs_error": 5.9723854064941406e-05,
+        "rms_error": 6.098529292955388e-06,
+        "relative_l2": 6.806106196868508e-06,
+        "failed_elements": 0
+      },
+      "advantage": {
+        "max_abs_error": 0.0,
+        "rms_error": 0.0,
+        "relative_l2": 0.0,
+        "failed_elements": 0
+      }
+    },
+    "final_comparisons": {
+      "raw": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 7.301568984985352e-07,
+        "rms_error": 8.570694250628778e-09,
+        "relative_l2": 1.547226883799606e-05,
+        "cosine": 0.9999999998868196,
+        "worst": [
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 7.301568984985352e-07,
+            "coordinate": [
+              13,
+              267
+            ],
+            "native": -0.058729369193315506,
+            "trl": -0.058730099350214005,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.21.mlp.up_proj.lora_B",
+            "max_abs_error": 6.92903995513916e-07,
+            "coordinate": [
+              5,
+              2258
+            ],
+            "native": -0.019310088828206062,
+            "trl": -0.019310781732201576,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 6.146728992462158e-07,
+            "coordinate": [
+              7,
+              358
+            ],
+            "native": 0.02506149932742119,
+            "trl": 0.025060884654521942,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 5.6438148021698e-07,
+            "coordinate": [
+              3,
+              252
+            ],
+            "native": 0.00040658051148056984,
+            "trl": 0.00040601613000035286,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.15.self_attn.q_proj.lora_B",
+            "max_abs_error": 5.175825208425522e-07,
+            "coordinate": [
+              4,
+              313
+            ],
+            "native": 0.0037761670537292957,
+            "trl": 0.003775649471208453,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "clipped": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.0046870708465576e-07,
+        "rms_error": 4.735923618368595e-09,
+        "relative_l2": 1.5045452345799927e-05,
+        "cosine": 0.9999999998868179,
+        "worst": [
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 4.0046870708465576e-07,
+            "coordinate": [
+              7,
+              358
+            ],
+            "native": 0.014241182245314121,
+            "trl": 0.014240781776607037,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.21.mlp.up_proj.lora_B",
+            "max_abs_error": 3.5390257835388184e-07,
+            "coordinate": [
+              5,
+              2258
+            ],
+            "native": -0.010972946882247925,
+            "trl": -0.010973300784826279,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 3.215245669707656e-07,
+            "coordinate": [
+              3,
+              252
+            ],
+            "native": 0.00023103912826627493,
+            "trl": 0.00023071760369930416,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.15.self_attn.q_proj.lora_B",
+            "max_abs_error": 3.0174851417541504e-07,
+            "coordinate": [
+              4,
+              313
+            ],
+            "native": 0.0021458046976476908,
+            "trl": 0.0021455029491335154,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 2.980232238769531e-07,
+            "coordinate": [
+              13,
+              267
+            ],
+            "native": -0.03337292745709419,
+            "trl": -0.03337322548031807,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "current": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.982948303222656e-05,
+        "rms_error": 4.834432736479619e-06,
+        "relative_l2": 4.616902367352067e-06,
+        "cosine": 0.9999999999893985,
+        "worst": [
+          {
+            "tensor": "5",
+            "max_abs_error": 4.982948303222656e-05,
+            "coordinate": [
+              0,
+              44
+            ],
+            "native": -1.4268262386322021,
+            "trl": -1.4268760681152344,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 4.100799560546875e-05,
+            "coordinate": [
+              0,
+              205
+            ],
+            "native": -3.4773359298706055,
+            "trl": -3.477294921875,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 2.574920654296875e-05,
+            "coordinate": [
+              0,
+              67
+            ],
+            "native": -2.35451602935791,
+            "trl": -2.354541778564453,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 2.4557113647460938e-05,
+            "coordinate": [
+              0,
+              8
+            ],
+            "native": -2.380796194076538,
+            "trl": -2.3807716369628906,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "7",
+            "max_abs_error": 2.2411346435546875e-05,
+            "coordinate": [
+              0,
+              20
+            ],
+            "native": -3.65089750289917,
+            "trl": -3.6508750915527344,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "parameter": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 1,
+        "failed_tensors": 1,
+        "strict_passed": false,
+        "max_abs_error": 5.256455551716499e-06,
+        "rms_error": 6.936641072251973e-09,
+        "relative_l2": 6.816629684163242e-07,
+        "cosine": 0.9999999999997685,
+        "worst": [
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_B",
+            "max_abs_error": 5.256455551716499e-06,
+            "coordinate": [
+              13,
+              330
+            ],
+            "native": 2.11233436857583e-05,
+            "trl": 1.58668881340418e-05,
+            "failed_elements": 1
+          },
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_A",
+            "max_abs_error": 3.7690624594688416e-06,
+            "coordinate": [
+              955,
+              13
+            ],
+            "native": 0.007986905053257942,
+            "trl": 0.007990674115717411,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_A",
+            "max_abs_error": 3.712717443704605e-06,
+            "coordinate": [
+              2568,
+              11
+            ],
+            "native": 0.003551656845957041,
+            "trl": 0.0035553695634007454,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.7.mlp.down_proj.lora_B",
+            "max_abs_error": 2.9574730433523655e-06,
+            "coordinate": [
+              11,
+              319
+            ],
+            "native": -1.2375618098303676e-05,
+            "trl": -1.533309114165604e-05,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_B",
+            "max_abs_error": 2.5355247998959385e-06,
+            "coordinate": [
+              6,
+              537
+            ],
+            "native": -7.411673777824035e-06,
+            "trl": -4.8761489779280964e-06,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "update": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 3,
+        "failed_tensors": 3,
+        "strict_passed": false,
+        "max_abs_error": 5.256455551716499e-06,
+        "rms_error": 6.936641080336034e-09,
+        "relative_l2": 0.00023924308521636618,
+        "cosine": 0.9999999713819391,
+        "worst": [
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_B",
+            "max_abs_error": 5.256455551716499e-06,
+            "coordinate": [
+              13,
+              330
+            ],
+            "native": 2.11233436857583e-05,
+            "trl": 1.58668881340418e-05,
+            "failed_elements": 1
+          },
+          {
+            "tensor": "model.layers.0.self_attn.v_proj.lora_A",
+            "max_abs_error": 3.7690624594688416e-06,
+            "coordinate": [
+              955,
+              13
+            ],
+            "native": 7.978640496730804e-06,
+            "trl": 1.1747702956199646e-05,
+            "failed_elements": 1
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_A",
+            "max_abs_error": 3.712717443704605e-06,
+            "coordinate": [
+              2568,
+              11
+            ],
+            "native": 3.9138831198215485e-06,
+            "trl": 7.6266005635261536e-06,
+            "failed_elements": 1
+          },
+          {
+            "tensor": "model.layers.7.mlp.down_proj.lora_B",
+            "max_abs_error": 2.9574730433523655e-06,
+            "coordinate": [
+              11,
+              319
+            ],
+            "native": -1.2375618098303676e-05,
+            "trl": -1.533309114165604e-05,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.4.mlp.down_proj.lora_B",
+            "max_abs_error": 2.5355247998959385e-06,
+            "coordinate": [
+              6,
+              537
+            ],
+            "native": -7.411673777824035e-06,
+            "trl": -4.8761489779280964e-06,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "exp_avg": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 8.061761036515236e-08,
+        "rms_error": 1.1364530318737196e-09,
+        "relative_l2": 1.5968461045325127e-05,
+        "cosine": 0.9999999998769813,
+        "worst": [
+          {
+            "tensor": "model.layers.4.self_attn.q_proj.lora_B",
+            "max_abs_error": 8.061761036515236e-08,
+            "coordinate": [
+              3,
+              1791
+            ],
+            "native": 0.0008129434427246451,
+            "trl": 0.00081286282511428,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.11.self_attn.q_proj.lora_B",
+            "max_abs_error": 7.101334631443024e-08,
+            "coordinate": [
+              2,
+              1597
+            ],
+            "native": 0.0013024647487327456,
+            "trl": 0.0013023937353864312,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 6.775371730327606e-08,
+            "coordinate": [
+              4,
+              2
+            ],
+            "native": 0.002245540963485837,
+            "trl": 0.0022456087172031403,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.12.mlp.up_proj.lora_B",
+            "max_abs_error": 6.714253686368465e-08,
+            "coordinate": [
+              8,
+              130
+            ],
+            "native": -0.0003764849971048534,
+            "trl": -0.0003765521396417171,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.6.self_attn.q_proj.lora_B",
+            "max_abs_error": 6.618211045861244e-08,
+            "coordinate": [
+              2,
+              1661
+            ],
+            "native": 0.0009542431798763573,
+            "trl": 0.0009541769977658987,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "exp_avg_sq": {
+        "elements": 10092544,
+        "tensors": 392,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 5.661604518536478e-11,
+        "rms_error": 8.660918473552517e-14,
+        "relative_l2": 9.921400313001105e-06,
+        "cosine": 0.9999999999512419,
+        "worst": [
+          {
+            "tensor": "model.layers.11.self_attn.q_proj.lora_B",
+            "max_abs_error": 5.661604518536478e-11,
+            "coordinate": [
+              2,
+              1597
+            ],
+            "native": 2.441736114633386e-06,
+            "trl": 2.4417927306785714e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.20.self_attn.q_proj.lora_B",
+            "max_abs_error": 3.774403012357652e-11,
+            "coordinate": [
+              1,
+              252
+            ],
+            "native": 3.926234967366327e-06,
+            "trl": 3.926197223336203e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.2.mlp.down_proj.lora_B",
+            "max_abs_error": 3.2514435588382185e-11,
+            "coordinate": [
+              7,
+              2
+            ],
+            "native": 2.5195902253472013e-06,
+            "trl": 2.5196227397827897e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.27.mlp.up_proj.lora_B",
+            "max_abs_error": 2.3419488570652902e-11,
+            "coordinate": [
+              13,
+              267
+            ],
+            "native": 2.4588821361248847e-06,
+            "trl": 2.4589055556134554e-06,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "model.layers.3.mlp.up_proj.lora_B",
+            "max_abs_error": 2.319211489520967e-11,
+            "coordinate": [
+              13,
+              52
+            ],
+            "native": 9.646955732023343e-07,
+            "trl": 9.647187653172296e-07,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "probe": {
+        "elements": 185,
+        "tensors": 2,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 6.330013275146484e-05,
+        "rms_error": 7.230882426064801e-06,
+        "relative_l2": 9.346803634596245e-06,
+        "cosine": 0.9999999999567567,
+        "worst": [
+          {
+            "tensor": "4",
+            "max_abs_error": 6.330013275146484e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -1.963708519935608,
+            "trl": -1.9637718200683594,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "0",
+            "max_abs_error": 1.806020736694336e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -0.5753316283226013,
+            "trl": -0.5753135681152344,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "loss": {
+        "elements": 1,
+        "tensors": 1,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.086532027144929e-07,
+        "rms_error": 4.086532027144929e-07,
+        "relative_l2": 0.0001769314290357248,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "loss",
+            "max_abs_error": 4.086532027144929e-07,
+            "coordinate": [],
+            "native": -0.002310078591108322,
+            "trl": -0.0023096699379056077,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "norm": {
+        "elements": 1,
+        "tensors": 1,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 6.379902591113762e-06,
+        "rms_error": 6.379902591113762e-06,
+        "relative_l2": 3.6253648186455748e-06,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "norm",
+            "max_abs_error": 6.379902591113762e-06,
+            "coordinate": [],
+            "native": 1.7597896434662443,
+            "trl": 1.7597960233688354,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "old": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 4.291534423828125e-05,
+        "rms_error": 4.870517195887956e-06,
+        "relative_l2": 4.657279343586283e-06,
+        "cosine": 0.9999999999891552,
+        "worst": [
+          {
+            "tensor": "3",
+            "max_abs_error": 4.291534423828125e-05,
+            "coordinate": [
+              0,
+              67
+            ],
+            "native": -6.120680809020996,
+            "trl": -6.120723724365234,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 3.147125244140625e-05,
+            "coordinate": [
+              0,
+              21
+            ],
+            "native": -1.7098627090454102,
+            "trl": -1.7098941802978516,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 2.7179718017578125e-05,
+            "coordinate": [
+              0,
+              0
+            ],
+            "native": -2.4979701042175293,
+            "trl": -2.497997283935547,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "7",
+            "max_abs_error": 2.6226043701171875e-05,
+            "coordinate": [
+              0,
+              20
+            ],
+            "native": -3.6637349128723145,
+            "trl": -3.6637611389160156,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 2.5033950805664062e-05,
+            "coordinate": [
+              0,
+              206
+            ],
+            "native": -2.3479483127593994,
+            "trl": -2.3479232788085938,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "ref": {
+        "elements": 766,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 3.826618194580078e-05,
+        "rms_error": 4.629544516351137e-06,
+        "relative_l2": 4.4230908319752334e-06,
+        "cosine": 0.9999999999912003,
+        "worst": [
+          {
+            "tensor": "5",
+            "max_abs_error": 3.826618194580078e-05,
+            "coordinate": [
+              0,
+              44
+            ],
+            "native": -1.4300516843795776,
+            "trl": -1.4300899505615234,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 3.5762786865234375e-05,
+            "coordinate": [
+              0,
+              19
+            ],
+            "native": -5.451700687408447,
+            "trl": -5.4517364501953125,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 3.170967102050781e-05,
+            "coordinate": [
+              0,
+              8
+            ],
+            "native": -2.1141860485076904,
+            "trl": -2.114217758178711,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 2.47955322265625e-05,
+            "coordinate": [
+              0,
+              40
+            ],
+            "native": -16.599153518676758,
+            "trl": -16.599178314208984,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "0",
+            "max_abs_error": 1.6927719116210938e-05,
+            "coordinate": [
+              0,
+              25
+            ],
+            "native": -2.2488996982574463,
+            "trl": -2.2489166259765625,
+            "failed_elements": 0
+          }
+        ]
+      },
+      "advantage": {
+        "elements": 8,
+        "tensors": 8,
+        "failed_elements": 0,
+        "failed_tensors": 0,
+        "strict_passed": true,
+        "max_abs_error": 0.0,
+        "rms_error": 0.0,
+        "relative_l2": 0.0,
+        "cosine": 1.0,
+        "worst": [
+          {
+            "tensor": "0",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "1",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "2",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": 1.4997000694274902,
+            "trl": 1.4997000694274902,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "3",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -0.4999000132083893,
+            "trl": -0.4999000132083893,
+            "failed_elements": 0
+          },
+          {
+            "tensor": "4",
+            "max_abs_error": 0.0,
+            "coordinate": [
+              0
+            ],
+            "native": -1.4997000694274902,
+            "trl": -1.4997000694274902,
+            "failed_elements": 0
+          }
+        ]
+      }
+    },
+    "parameter_max_error_first_nonzero_step": 1,
+    "parameter_max_error_final_over_first_nonzero": 1.0002173657965228,
+    "failed_check_kinds": [
+      "parameter"
+    ],
+    "criteria_sha256": "750f62a92dbb65a656e28f555e6cacfd5ec9481c4afc6db6701ac1be8ae1d2ea",
+    "result_sha256": "62780b676b171554fc20002abe53db2670ddb4809dafadde6aba4d1343ecf459"
+  }
+}

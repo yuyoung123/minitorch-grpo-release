@@ -1,0 +1,19 @@
+intervention,live_rows,cache_length,baseline_ms,candidate_ms,median_paired_latency_reduction_pct,faster_pairs_of_4,passed_gate
+RoPE fusion,2,32,295.148,281.448,4.7203,4,true
+RoPE fusion,2,162,296.893,285.071,4.3487,4,true
+RoPE fusion,2,512,296.479,284.636,4.6293,4,true
+RoPE fusion,4,32,297.432,284.314,4.4777,4,true
+RoPE fusion,4,162,297.678,283.803,4.2219,4,true
+RoPE fusion,4,512,299.288,283.190,4.3741,4,true
+Softmax fusion on RoPE,2,32,285.921,270.286,4.3576,4,true
+Softmax fusion on RoPE,2,162,284.307,270.394,4.4015,4,true
+Softmax fusion on RoPE,2,512,285.165,273.474,4.3841,4,true
+Softmax fusion on RoPE,4,32,285.001,270.251,4.2994,4,true
+Softmax fusion on RoPE,4,162,286.064,274.669,4.5022,4,true
+Softmax fusion on RoPE,4,512,285.991,272.191,4.0341,4,true
+Direct SGEMM dispatch,2,32,284.233,285.573,-0.4944,2,false
+Direct SGEMM dispatch,2,162,283.862,285.464,-0.5779,2,false
+Direct SGEMM dispatch,2,512,283.842,285.438,-0.5818,2,false
+Direct SGEMM dispatch,4,32,286.044,285.097,0.6994,3,false
+Direct SGEMM dispatch,4,162,285.728,286.190,-0.1775,2,false
+Direct SGEMM dispatch,4,512,285.562,286.048,0.2872,2,false

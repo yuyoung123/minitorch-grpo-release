@@ -1,0 +1,67 @@
+{
+  "steps": 20,
+  "iterations_per_rollout": 2,
+  "warmup_steps": 0,
+  "lr": 5e-06,
+  "strict_tolerances": {
+    "raw": {
+      "atol": 3e-05,
+      "rtol": 0.002
+    },
+    "clipped": {
+      "atol": 3e-06,
+      "rtol": 0.002
+    },
+    "parameter": {
+      "atol": 3e-06,
+      "rtol": 0.0003
+    },
+    "exp_avg": {
+      "atol": 3e-07,
+      "rtol": 0.002
+    },
+    "exp_avg_sq": {
+      "atol": 3e-09,
+      "rtol": 0.002
+    },
+    "logps": {
+      "atol": 0.0003,
+      "rtol": 0.0001
+    },
+    "loss": {
+      "atol": 1e-06,
+      "rtol": 0.0001
+    },
+    "norm": {
+      "atol": 0.0002,
+      "rtol": 0.002
+    },
+    "advantage": {
+      "atol": 1e-06,
+      "rtol": 1e-05
+    }
+  },
+  "functional_limits": {
+    "gradient_relative_l2": 0.001,
+    "gradient_cosine_min": 0.99999,
+    "moment_relative_l2": 0.001,
+    "adapter_update_relative_l2": 0.01
+  },
+  "initial_adapter_sha256": "354c3b7ef4b8dba689fb980aaf7424edeb888bb8bb6467dfe45ad6618070582f",
+  "rollouts_sha256": {
+    "rollout-00000.json": "367c067821ca653923bbd8dc36ebb4f6e24aa87d6ecbcfdf4e20f5a1d29623f2",
+    "rollout-00001.json": "bc4e81a410c483e859ccf38962ce38c9dd71e11e6a69fd360223b515be755b3c",
+    "rollout-00002.json": "eadff644bd07a6738aa77cd74fd00ee368c74b421812e39eddf730698fdb1b3f",
+    "rollout-00003.json": "c9b06178a1c3462e7b78d369f08c1c8d496aaa04281987bbb3a32304d476a901",
+    "rollout-00004.json": "9a770a589bfb39d88ef0f6b599ca15620ee7e6fb6d2f19aa914f4b59cb489410",
+    "rollout-00005.json": "cb82014c8e02f2db5456ee9ad9e008ad8a35102111682f072c81515979707d4e",
+    "rollout-00006.json": "2056523379241eb5e384b733dd2820d6c0c3a57bd358df7cdc7a76569a2f2c9c",
+    "rollout-00007.json": "8a0e2c215de0f90e5352bbf1b38acccdfe159426073e271979fd1d13cf5a6b05",
+    "rollout-00008.json": "c9e8bf5cbf15c5d00cf897ab619ecaf10387a6815352f289a56c19eb59c66659",
+    "rollout-00009.json": "9252b683fcc3dbba0edfbff08b4ec07146e55baf14914f7bc785a76d00970ed6"
+  },
+  "cache_protocol": "Each framework independently computes old/ref caches once per two-update rollout; Torch advantages computed independently.",
+  "scope": "External canonical native archived rollouts, no sampling. This is controlled numerical replay, not a new on-policy quality run.",
+  "probes": "Fixed completion logprobs on row0 and rowG of the first rollout, after each update.",
+  "gate_policy": "Continue all steps on gate failures; retain original strict gates separately from predeclared functional drift gates."
+}

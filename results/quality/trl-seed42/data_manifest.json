@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "model_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "split_seed": 11868,
+  "validation_size": 256,
+  "source_split": "train",
+  "source_size": 7473,
+  "sha256": {
+    "train.jsonl": "1f7456c2a1b63acaa185947c8ff3f0801351e6c6ea7fd2e0bc3ea368eb3b7f24",
+    "validation.jsonl": "128a2584d06e00999c2378dae2eb50e81508ee4b85ff2178ef58a27348e7fab9"
+  }
+}
